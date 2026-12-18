@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/kunal02042006/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/kunal02042006/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kunal02042006/Leetcode/tree/master/0283-move-zeroes) |
+| [0622-design-circular-queue](https://github.com/kunal02042006/Leetcode/tree/master/0622-design-circular-queue) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kunal02042006/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kunal02042006/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kunal02042006/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/kunal02042006/Leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/kunal02042006/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kunal02042006/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0622-design-circular-queue](https://github.com/kunal02042006/Leetcode/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/kunal02042006/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kunal02042006/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
@@ -227,4 +229,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/kunal02042006/Leetcode/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/kunal02042006/Leetcode/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/kunal02042006/Leetcode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
