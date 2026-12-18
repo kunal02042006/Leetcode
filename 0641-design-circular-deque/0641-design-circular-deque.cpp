@@ -114,7 +114,7 @@ public:
     }
     
     bool isFull() {
-     if ((rear + 1) % size == front) {
+     if ((rear + 1) % size == front) {  //front != 0 && rear == (front - 1) % size
         return true;
     }
     else {
